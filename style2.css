@@ -1,0 +1,80 @@
+/* General Reset */
+* { margin: 0; padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif; 
+  }
+body {
+     background-color:rgb(248, 204, 218);
+     color: #333; }
+
+/* Flexbox Navigation */
+.navbar {
+    font-weight: bold;
+    font-size: xx-large;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+   background: #00695c;
+    color: black;
+}
+.nav-links
+ { display: flex; 
+   list-style: none; 
+   gap: 20px;
+   color: white
+ 
+  }
+
+.nav-links a 
+{ color: black; 
+  text-decoration: none; 
+  font-weight: bold;
+ }
+
+/* CSS Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns */
+    gap: 20px;
+    padding: 40px 5%;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Form Styling */
+.field { margin-bottom: 15px; }
+input { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 4px; }
+button { 
+    padding: 10px 20px; 
+    background: #00695c; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 4px;
+}
+.error-msg { color: #d32f2f; font-size: 0.8rem; display: block; margin-top: 4px; }
+
+/* To-Do Styling */
+.todo-input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+#taskList { list-style: none; }
+#taskList li { 
+    background: #e0f2f1; 
+    margin-bottom: 8px; 
+    padding: 10px; 
+    display: flex; 
+    justify-content: space-between;
+    border-radius: 4px;
+}
+.delete-btn { color: red; cursor: pointer; font-weight: bold; }
+
+/* Responsive Media Query */
+@media (max-width: 768px) {
+    .grid-container { grid-template-columns: 1fr; } /* Stack columns on mobile */
+    .navbar { flex-direction: column; gap: 10px; }
+}
