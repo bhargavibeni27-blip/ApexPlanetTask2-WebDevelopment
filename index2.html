@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Web Task</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ApexPlanet Tasks</div>
+        <ul class="nav-links">
+            <li><a href="#todo">To-Do List</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="grid-container">
+        <section id="todo" class="card">
+            <h2>Dynamic To-Do List</h2>
+            <div class="todo-input-group">
+                <input type="text" id="todoInput" placeholder="Add a new task...">
+                <button id="addBtn">Add</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <div class="field">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Your Name">
+                    <small class="error-msg"></small>
+                </div>
+                <div class="field">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="email@example.com">
+                    <small class="error-msg"></small>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script2.js"></script>
+</body>
+</html>
